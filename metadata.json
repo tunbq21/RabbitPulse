@@ -1,0 +1,6 @@
+{
+  "name": "RabbitMQ Topology & Message Flow Manager",
+  "description": "Full-stack real RabbitMQ topology manager, message flow visualizer, queue monitor, and exchange routing inspector.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
